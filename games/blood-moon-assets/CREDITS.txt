@@ -1,0 +1,36 @@
+캐릭터 / 몬스터 / 보스 스프라이트 출처
+=====================================
+
+Universal LPC Spritesheet (Liberated Pixel Cup)
+- 레포: https://github.com/jrconway3/Universal-LPC-spritesheet
+- 라이선스: CC-BY-SA 3.0 및 GPL 3.0 (듀얼 라이선스)
+- 사용 레이어: body / torso / legs / head / hair (male, 64px LPC 표준 시트)
+
+라이선스 조건:
+- 저작자 표기(attribution) 필요 — 게임 타이틀 화면에 표기됨.
+- CC-BY-SA 3.0: 2차 저작물도 동일 라이선스로 공유(share-alike).
+- 원작자: LPC 기여자 다수 (Stephen Challener(Redshrike), Johannes Sjölund(wulax),
+  Marcel van de Steeg, Manuel Riecke 등). 전체 기여자 목록은 위 레포 참조.
+
+배포 시: 위 표기와 라이선스를 함께 포함할 것. 순수 CC0가 필요하면
+Kenney(kenney.nl) 또는 0x72 등 CC0 팩으로 교체 가능.
+
+
+보스 몬스터 스프라이트 출처
+=====================================
+
+DawnLike — Universal Rogue-like tileset
+- 원작자: DragonDePlatino (DawnBringer 16 팔레트 기반)
+- 미러 레포: https://github.com/hadean-mirrors/dawnlike
+- 라이선스: CC-BY 4.0 / OGA-BY 3.0
+- 사용: Characters/ 의 Demon, Undead, Quadraped, Reptile, Humanoid,
+  Elemental, Avian, Slime 시트(16×16, 2프레임) — 보스 외형으로 확대 사용.
+- 조건: 저작자 표기(attribution) 필요 — 게임 타이틀 화면 + 본 파일에 표기.
+
+
+폭발 이펙트 출처
+=====================================
+Explosion Animations Pack — ansimuz (Luis Zuno)
+- 출처: https://ansimuz.itch.io/explosion-animations-pack
+- 라이선스: CC0 1.0 Universal (자유 사용·수정, 표기 불필요)
+- 사용: explosion-1-d(12프레임), b(8프레임) 스프라이트시트 → 게임 폭발 이펙트
